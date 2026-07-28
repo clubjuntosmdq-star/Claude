@@ -1,0 +1,223 @@
+================================================================================
+                    🏋️ GYM SAAS - EMPIEZA AQUI
+                     (SIN SABER PROGRAMAR)
+================================================================================
+
+¡HOLA! Si llegaste aquí es porque no sabes nada de programación.
+Tranquilo. Esto es PASO A PASO. Solo sigue los números.
+
+================================================================================
+                           PASO 1: PREPARA TU PC
+================================================================================
+
+Necesitas INSTALAR 2 COSAS (solo una vez):
+
+1️⃣  INSTALA NODE.JS
+    → Ve a: https://nodejs.org/
+    → Descarga la versión LTS (la grande)
+    → Instala (siguiente, siguiente, siguiente)
+    → Reinicia tu PC
+
+2️⃣  INSTALA GIT
+    → Ve a: https://git-scm.com/download/win
+    → Descarga Git for Windows
+    → Instala (siguiente, siguiente, siguiente)
+
+✅ CUANDO TERMINES, CONTINÚA AL PASO 2
+
+================================================================================
+                         PASO 2: DESCARGA CARPETA
+================================================================================
+
+1️⃣  DESCARGA TODOS ESTOS ARCHIVOS:
+    Están en: C:\Users\nicco\AppData\Local\Temp\claude\...\scratchpad\
+
+    ⚠️  FÁCIL: Pídele a alguien que te los pase o
+        descargalos uno a uno del scratchpad
+
+2️⃣  CREA UNA CARPETA EN TU PC:
+    C:\Users\[TuNombre]\Proyectos\gym-saas
+
+3️⃣  METE TODOS LOS ARCHIVOS AHÍ
+
+✅ CUANDO TERMINES, CONTINÚA AL PASO 3
+
+================================================================================
+                         PASO 3: ABRE CMD (Terminal)
+================================================================================
+
+1️⃣  PRESIONA: Windows + R
+2️⃣  Escribe: cmd
+3️⃣  Presiona ENTER
+4️⃣  Aparece ventana negra (eso es la terminal)
+
+✅ CUANDO VEAS LA VENTANA NEGRA, CONTINÚA AL PASO 4
+
+================================================================================
+                    PASO 4: COPIAR ESTOS COMANDOS UNO POR UNO
+================================================================================
+
+En la ventana negra (terminal), copia esto y pega (Ctrl+V):
+
+COMANDO 1:
+cd C:\Users\[TuNombre]\Proyectos\gym-saas
+(reemplaza [TuNombre] con tu nombre de usuario)
+
+PRESIONA ENTER y espera.
+
+---
+
+COMANDO 2:
+npm install
+
+PRESIONA ENTER y espera 2-3 minutos (verás texto raro, normal)
+
+---
+
+COMANDO 3:
+npm run dev
+
+PRESIONA ENTER. Aparecerá algo como:
+  "Local: http://localhost:3000"
+
+✅ CUANDO VEAS ESE LINK, CONTINÚA AL PASO 5
+
+================================================================================
+                          PASO 5: ABRE EN NAVEGADOR
+================================================================================
+
+1️⃣  Copia el link que viste (http://localhost:3000)
+2️⃣  Abre Firefox o Chrome
+3️⃣  Pega el link en la barra de direcciones
+4️⃣  Presiona ENTER
+
+VERÁS UNA PÁGINA AZUL CON:
+  • Dashboard
+  • Socios
+  • Ventas
+  • Control de Acceso
+
+¡ESO ES! ✅ FUNCIONANDO
+
+================================================================================
+                       PASO 6: SETUP SUPABASE (5 min)
+================================================================================
+
+Supabase = La base de datos (donde guarda los datos)
+
+1️⃣  Ve a: https://supabase.com
+2️⃣  Click "Sign Up" (crear cuenta gratis)
+3️⃣  Completa formulario (email, contraseña)
+4️⃣  Verifica email (click link que te envían)
+5️⃣  Click "New Project"
+6️⃣  Nombre: "gym-saas"
+7️⃣  Región: "South America - São Paulo"
+8️⃣  Click "Create new project"
+9️⃣  ESPERA 2-3 MINUTOS a que cargue
+
+CUANDO CARGUE:
+  • Ve a la sección "SQL Editor"
+  • Click "New Query"
+  • Copia TODO el contenido de: gym-saas-schema.sql
+  • Pega en el editor de Supabase
+  • Click "RUN" (botón rojo)
+  • ESPERA a que termine
+
+10️⃣ COPIA ESTAS 3 COSAS:
+   • NEXT_PUBLIC_SUPABASE_URL
+   • NEXT_PUBLIC_SUPABASE_ANON_KEY
+   • SUPABASE_SERVICE_ROLE_KEY
+
+   (Las encuentras en: Settings → API → Project API keys)
+
+================================================================================
+                    PASO 7: PEGA LAS CLAVES EN .env.local
+================================================================================
+
+1️⃣  Abre tu carpeta gym-saas
+2️⃣  Busca archivo ".env.local"
+3️⃣  Abrelo con Notepad
+4️⃣  Reemplaza esto:
+
+NEXT_PUBLIC_SUPABASE_URL=tu-url-aqui
+NEXT_PUBLIC_SUPABASE_ANON_KEY=tu-key-aqui
+SUPABASE_SERVICE_ROLE_KEY=tu-service-role-key-aqui
+
+Por las que copiaste de Supabase.
+
+5️⃣  Guarda (Ctrl+S)
+6️⃣  Cierra Notepad
+
+✅ LISTO. AHORA TU APP ESTÁ CONECTADA A LA BASE DE DATOS
+
+================================================================================
+                           PASO 8: REINICIA APP
+================================================================================
+
+En la ventana negra (terminal):
+
+1️⃣  Presiona: Ctrl + C (para parar la app)
+2️⃣  Escribe: npm run dev
+3️⃣  ENTER
+
+Verás el link azul de nuevo:
+http://localhost:3000
+
+Abre en navegador. Listo.
+
+================================================================================
+                              ✅ COMPLETO
+================================================================================
+
+Ya tienes un SISTEMA COMPLETO DE GIMNASIO CON:
+
+✅ Dashboard (ver estadísticas)
+✅ Socios (agregar, editar, buscar miembros)
+✅ Control de Acceso (escanear QR, kiosco DNI)
+✅ Ventas (punto de venta con carrito)
+✅ Caja (seguimiento de dinero)
+
+================================================================================
+                        🆘 SI ALGO FALLA...
+================================================================================
+
+ERROR: "npm is not recognized"
+  → No instalaste Node.js correctamente
+  → Desinstala y vuelve a instalar desde nodejs.org
+
+ERROR: "Cannot find .env.local"
+  → El archivo existe pero está oculto
+  → Abre Explorador, ve a Ver → Mostrar archivos ocultos
+
+ERROR: "Port 3000 is already in use"
+  → Presiona Ctrl+C en la terminal
+  → Cierra otras apps
+  → Vuelve a escribir: npm run dev
+
+ERROR: "Supabase connection failed"
+  → Verifica que copiaste bien las claves
+  → Revisa que no hay espacios extra
+
+================================================================================
+                         📞 PRÓXIMOS PASOS
+================================================================================
+
+Una vez funcione:
+
+1. PRUEBA TODO:
+   • Agrega un socio
+   • Escanea QR (fake es ok)
+   • Crea una venta
+
+2. CUANDO ESTÉS LISTO PARA PUBLICAR:
+   • Ve a Vercel.com
+   • Sube tu proyecto
+   • Tu app estará en internet
+
+3. NECESITAS AYUDA:
+   • Pídele al Claude que hizo esto
+   • O contrata un developer en Fiverr
+
+================================================================================
+                    © 2026 - Gym SaaS - Made with Claude
+================================================================================

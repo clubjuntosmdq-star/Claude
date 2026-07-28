@@ -1,0 +1,159 @@
+================================================================================
+                    📥 QUÉ DESCARGAR DEL SCRATCHPAD
+================================================================================
+
+Todos estos archivos están en el scratchpad. DESCÁRGALOS EN ESTE ORDEN:
+
+================================================================================
+                        📌 ARCHIVOS CRÍTICOS
+================================================================================
+
+PRIMERO (lee estos):
+  ✅ COMIENZA-AQUI.txt ← LEE ESTO PRIMERO
+  ✅ SETUP.md
+  ✅ PROYECTO-COMPLETO.txt
+
+LUEGO (necesitas estos):
+  ✅ gym-saas-schema.sql ← Para Supabase
+  ✅ .env.example ← Renombra a .env.local
+
+================================================================================
+                    🗂️  ARCHIVOS DE CONFIGURACIÓN
+================================================================================
+
+Mete estos en la carpeta raíz (donde está package.json):
+
+  ✅ package.json
+  ✅ tsconfig.json
+  ✅ next.config.js
+  ✅ tailwind.config.js
+  ✅ postcss.config.js
+
+================================================================================
+                       📚 ARCHIVOS DE CÓDIGO
+================================================================================
+
+Crea estas CARPETAS:
+
+lib/
+  ✅ supabase.ts
+  ✅ auth.ts
+  ✅ hooks.ts
+  ✅ hooks/useAccess.ts
+
+types/
+  ✅ index.ts
+
+components/layout/
+  ✅ Sidebar.tsx
+  ✅ Header.tsx
+
+components/dashboard/
+  ✅ KpiCard.tsx
+  ✅ DatePicker.tsx
+  ✅ StatsDashboard.tsx
+  ✅ Spinner.tsx
+
+components/socios/
+  ✅ SocioFilters.tsx
+  ✅ SociosList.tsx
+
+components/forms/
+  ✅ SocioForm.tsx
+
+components/access/
+  ✅ QRScanner.tsx
+  ✅ AccessResult.tsx
+  ✅ NumericKeypad.tsx
+
+app/(app)/
+  ✅ layout.tsx
+
+app/(app)/dashboard/
+  ✅ page.tsx (renombra de app-dashboard-page.tsx)
+
+app/(app)/socios/
+  ✅ page.tsx (renombra de socios-page-listado.tsx)
+
+app/(app)/socios/nuevo/
+  ✅ page.tsx (renombra de socios-page-nuevo.tsx)
+
+app/(app)/socios/[id]/
+  ✅ page.tsx (renombra de socios-page-detalle.tsx)
+
+app/(app)/access/scan/
+  ✅ page.tsx (renombra de access-scan-page.tsx)
+
+app/(app)/access/kiosk/
+  ✅ page.tsx (renombra de access-kiosk-page.tsx)
+
+app/(app)/access/logs/
+  ✅ page.tsx (renombra de access-logs-page.tsx)
+
+app/(app)/ventas/pos/
+  ✅ page.tsx (renombra de ventas-POS-page.tsx)
+
+app/(app)/ventas/caja/
+  ✅ page.tsx (renombra de ventas-caja-page.tsx)
+
+app/(app)/membresias/planes/
+  ✅ page.tsx (renombra de membresias-planes-page.tsx)
+
+app/(app)/api/stats/
+  ✅ route.ts (renombra de api-stats-route.ts)
+
+app/(app)/api/socios/
+  ✅ route.ts (renombra de api-socios-route.ts)
+
+app/(app)/api/socios/[id]/
+  ✅ route.ts (renombra de api-socios-id-route.ts)
+
+app/(app)/api/access/validate/
+  ✅ route.ts (renombra de api-access-validate-route.ts)
+
+app/(app)/api/access/logs/
+  ✅ route.ts (renombra de api-access-logs-route.ts)
+
+app/(app)/api/ventas/
+  ✅ route.ts (renombra de api-ventas-route.ts)
+
+app/(app)/api/caja/
+  ✅ route.ts (renombra de api-caja-route.ts)
+
+================================================================================
+                        ⚠️  IMPORTANTE
+================================================================================
+
+Los archivos tienen nombres tipo:
+  • app-dashboard-page.tsx
+  • socios-page-listado.tsx
+  • api-stats-route.ts
+
+Cuando los bajes, RENOMBRA QUITANDO EL PREFIJO:
+  • app-dashboard-page.tsx → page.tsx
+  • socios-page-listado.tsx → page.tsx
+  • api-stats-route.ts → route.ts
+
+(Porque el nombre que importa es DÓNDE lo pongas, no el nombre del archivo)
+
+================================================================================
+                        📋 RESUMEN RÁPIDO
+================================================================================
+
+PASO 1: Descarga COMIENZA-AQUI.txt
+PASO 2: Lee COMIENZA-AQUI.txt
+PASO 3: Sigue los pasos 1-7 de ese archivo
+PASO 4: Descargas todos los .tsx y .ts
+PASO 5: Los organizas en las carpetas indicadas
+PASO 6: ¡Listo!
+
+================================================================================
+                      🎯 TOTAL DE ARCHIVOS
+================================================================================
+
+Aproximadamente 55+ archivos en total.
+
+Pero no te asustes. La mayoría son pequeños y el proceso de descarga
+es automático (selecciona, ctrl+c, ctrl+v).
+
+================================================================================

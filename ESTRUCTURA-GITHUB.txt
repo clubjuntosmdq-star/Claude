@@ -1,0 +1,255 @@
+================================================================================
+          📂 ESTRUCTURA EXACTA PARA SUBIR A TU REPOSITORIO GITHUB
+================================================================================
+
+Copia esta estructura EXACTAMENTE así en tu repo gym-saas de GitHub:
+
+================================================================================
+                         📁 RAÍZ DEL PROYECTO
+================================================================================
+
+gym-saas/
+│
+├── .env.example
+├── .gitignore
+├── package.json
+├── tsconfig.json
+├── next.config.js
+├── tailwind.config.js
+├── postcss.config.js
+├── README.md
+│
+├── 📁 lib/
+│   ├── supabase.ts
+│   ├── auth.ts
+│   ├── hooks.ts
+│   └── 📁 hooks/
+│       └── useAccess.ts
+│
+├── 📁 types/
+│   └── index.ts
+│
+├── 📁 components/
+│   ├── 📁 layout/
+│   │   ├── Sidebar.tsx
+│   │   └── Header.tsx
+│   ├── 📁 dashboard/
+│   │   ├── KpiCard.tsx
+│   │   ├── DatePicker.tsx
+│   │   ├── StatsDashboard.tsx
+│   │   └── Spinner.tsx
+│   ├── 📁 socios/
+│   │   ├── SocioFilters.tsx
+│   │   └── SociosList.tsx
+│   ├── 📁 forms/
+│   │   └── SocioForm.tsx
+│   ├── 📁 access/
+│   │   ├── QRScanner.tsx
+│   │   ├── AccessResult.tsx
+│   │   └── NumericKeypad.tsx
+│   └── 📁 common/
+│       └── Spinner.tsx
+│
+├── 📁 app/
+│   ├── layout.tsx
+│   └── 📁 (app)/
+│       ├── layout.tsx
+│       ├── 📁 dashboard/
+│       │   └── page.tsx
+│       ├── 📁 socios/
+│       │   ├── page.tsx
+│       │   ├── 📁 nuevo/
+│       │   │   └── page.tsx
+│       │   └── 📁 [id]/
+│       │       └── page.tsx
+│       ├── 📁 ventas/
+│       │   ├── 📁 pos/
+│       │   │   └── page.tsx
+│       │   └── 📁 caja/
+│       │       └── page.tsx
+│       ├── 📁 membresias/
+│       │   └── 📁 planes/
+│       │       └── page.tsx
+│       ├── 📁 access/
+│       │   ├── 📁 scan/
+│       │   │   └── page.tsx
+│       │   ├── 📁 kiosk/
+│       │   │   └── page.tsx
+│       │   └── 📁 logs/
+│       │       └── page.tsx
+│       └── 📁 api/
+│           ├── 📁 stats/
+│           │   └── route.ts
+│           ├── 📁 socios/
+│           │   ├── route.ts
+│           │   └── 📁 [id]/
+│           │       └── route.ts
+│           ├── 📁 ventas/
+│           │   └── route.ts
+│           ├── 📁 caja/
+│           │   └── route.ts
+│           └── 📁 access/
+│               ├── 📁 validate/
+│               │   └── route.ts
+│               └── 📁 logs/
+│                   └── route.ts
+│
+├── 📁 styles/
+│   └── globals.css
+│
+├── 📁 db/
+│   └── gym-saas-schema.sql
+│
+└── 📁 docs/
+    ├── SETUP.md
+    ├── COMIENZA-AQUI.txt
+    ├── LISTA-DESCARGAS.txt
+    ├── PROYECTO-COMPLETO.txt
+    └── RESUMEN-FINAL-GYM-SAAS.md
+
+================================================================================
+                    🔧 ARCHIVOS DESDE EL SCRATCHPAD
+================================================================================
+
+TODOS los archivos .tsx, .ts, .json, .js que necesitas YA ESTÁN
+en el scratchpad con estos nombres:
+
+CONFIGURACIÓN:
+  • package.json ← COPIAR
+  • tsconfig.json ← COPIAR
+  • next.config.js ← COPIAR
+  • tailwind.config.js ← COPIAR
+  • postcss.config.js ← COPIAR
+  • .env.example ← COPIAR (renombra a .env.local después)
+
+LIB:
+  • lib-supabase.ts → supabase.ts
+  • lib-auth.ts → auth.ts
+  • lib-hooks.ts → hooks.ts
+  • lib-access-hooks.ts → hooks/useAccess.ts
+
+TYPES:
+  • types-index.ts → index.ts
+
+COMPONENTS - LAYOUT:
+  • components-Sidebar.tsx → Sidebar.tsx
+  • components-Header.tsx → Header.tsx
+
+COMPONENTS - DASHBOARD:
+  • components-KpiCard.tsx → KpiCard.tsx
+  • components-DatePicker.tsx → DatePicker.tsx
+  • components-StatsDashboard.tsx → StatsDashboard.tsx
+  • components-Spinner.tsx → Spinner.tsx
+
+COMPONENTS - SOCIOS:
+  • socios-SocioFilters.tsx → SocioFilters.tsx
+  • socios-SociosList.tsx → SociosList.tsx
+
+COMPONENTS - FORMS:
+  • socios-SocioForm.tsx → SocioForm.tsx
+
+COMPONENTS - ACCESS:
+  • access-QRScanner.tsx → QRScanner.tsx
+  • access-AccessResult.tsx → AccessResult.tsx
+  • access-NumericKeypad.tsx → NumericKeypad.tsx
+
+APP - LAYOUT:
+  • app-layout.tsx → app/layout.tsx
+  • app-app-layout.tsx → app/(app)/layout.tsx
+
+APP - DASHBOARD:
+  • app-dashboard-page.tsx → app/(app)/dashboard/page.tsx
+
+APP - SOCIOS:
+  • socios-page-listado.tsx → app/(app)/socios/page.tsx
+  • socios-page-nuevo.tsx → app/(app)/socios/nuevo/page.tsx
+  • socios-page-detalle.tsx → app/(app)/socios/[id]/page.tsx
+
+APP - VENTAS:
+  • ventas-POS-page.tsx → app/(app)/ventas/pos/page.tsx
+  • ventas-caja-page.tsx → app/(app)/ventas/caja/page.tsx
+
+APP - MEMBRESÍAS:
+  • membresias-planes-page.tsx → app/(app)/membresias/planes/page.tsx
+
+APP - ACCESS:
+  • access-scan-page.tsx → app/(app)/access/scan/page.tsx
+  • access-kiosk-page.tsx → app/(app)/access/kiosk/page.tsx
+  • access-logs-page.tsx → app/(app)/access/logs/page.tsx
+
+APP - API:
+  • api-stats-route.ts → app/(app)/api/stats/route.ts
+  • api-socios-route.ts → app/(app)/api/socios/route.ts
+  • api-socios-id-route.ts → app/(app)/api/socios/[id]/route.ts
+  • api-ventas-route.ts → app/(app)/api/ventas/route.ts
+  • api-caja-route.ts → app/(app)/api/caja/route.ts
+  • api-access-validate-route.ts → app/(app)/api/access/validate/route.ts
+  • api-access-logs-route.ts → app/(app)/api/access/logs/route.ts
+
+DATABASE:
+  • gym-saas-schema.sql → db/gym-saas-schema.sql
+
+DOCUMENTACIÓN:
+  • SETUP.md → docs/SETUP.md
+  • COMIENZA-AQUI.txt → docs/COMIENZA-AQUI.txt
+  • etc...
+
+================================================================================
+                    ⚠️  ARCHIVOS QUE NO ESTÁN
+================================================================================
+
+Estos archivos DEBES CREARLOS (son de Next.js automático):
+
+  • .gitignore ← Crea con este contenido:
+    node_modules/
+    .next/
+    .env.local
+    .env.*.local
+    *.log
+
+  • README.md ← Crea con:
+    # Gym SaaS
+    Sistema de gestión para gimnasios/clubes deportivos
+
+  • styles/globals.css ← Ya te di el contenido en FASE-1A
+
+  • public/ ← Crea carpeta vacía (para imágenes luego)
+
+================================================================================
+                    📋 PASOS PARA SUBIR A GITHUB
+================================================================================
+
+1️⃣  EN GITHUB:
+    • Ve a tu repo gym-saas
+    • Click "Add file" → "Create new file"
+
+2️⃣  CREA ESTRUCTURA:
+    • Crea carpetas: lib, types, components, app, styles, db, docs
+    • Sube cada archivo en su carpeta correspondiente
+
+3️⃣  O MÁS FÁCIL - USA GIT EN TU PC:
+    git clone https://github.com/[TuUsuario]/gym-saas.git
+    cd gym-saas
+
+    # Copia los archivos del scratchpad aquí
+
+    git add .
+    git commit -m "Primer commit: estructura base"
+    git push
+
+================================================================================
+                         ✅ LISTO PARA VERCEL
+================================================================================
+
+Una vez subes a GitHub:
+
+1. Ve a https://vercel.com
+2. Login con GitHub
+3. Click "New Project"
+4. Selecciona "gym-saas"
+5. Click "Deploy"
+6. ESPERA 3-5 min
+
+TU APP ESTARÁ EN INTERNET.
+
+================================================================================
